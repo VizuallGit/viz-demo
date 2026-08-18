@@ -9,4 +9,22 @@ fields:
       sets:
         items:
           display: Items
-          sets: {}
+          sets:
+            hero/style_1:
+              display: 'Hero style 1'
+              image: screenshot-2026-05-17-at-21.56.53.png
+              fields:
+                - import: hero_style_1
+            hero/style_2:
+              display: 'Hero style 2'
+              fields:
+                - import: hero_style_2
+            entries/style_1:
+              display: 'Entries style 1'
+              image: screenshot-2026-05-17-at-22.10.24.png
+              fields:
+                - import: entries_style_1
+            media_textbox/style_1:
+              display: 'Media textbox Style 1'
+              fields:
+                - import: media_textbox_style_1

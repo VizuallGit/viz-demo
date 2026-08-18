@@ -1,0 +1,133 @@
+primary_color: '#b80000'
+primary_tones_bias: 3
+primary_saturation: 3
+secondary_color: '#8900fa'
+secondary_tones_bias: 0
+secondary_saturation: 0
+tertiary_tones_bias: 0
+tertiary_saturation: 0
+quaternary_tones_bias: 0
+quaternary_saturation: 0
+color_schemes:
+  - id: NDwz-313jcIyN1vuDCEkU
+    handle: theme-1
+    label: 'theme 1'
+    background_color: '#b80000'
+    text_color: '#fdf2f0'
+    button_one_color: '#fdf2f0'
+    button_one_hover_color: '#190000'
+    type: color_scheme
+    enabled: true
+container_width: 75em
+fluid_sizes:
+  max_viewport: 1200
+  unit: vw
+  sizes:
+    - handle: size-100
+      min: 15
+      max: 16
+      id: default-0
+    - handle: size-200
+      min: 16
+      max: 18
+      id: default-1
+    - handle: size-300
+      min: 18
+      max: 22
+      id: default-2
+    - handle: size-400
+      min: 21
+      max: 26
+      id: default-3
+    - handle: size-500
+      min: 24
+      max: 34
+      id: default-4
+    - handle: size-600
+      min: 31
+      max: 44
+      id: default-5
+    - handle: size-700
+      min: 38
+      max: 56
+      id: default-6
+    - handle: size-800
+      min: 48
+      max: 70
+      id: default-7
+    - handle: size-900
+      min: 60
+      max: 86
+      id: default-8
+    - handle: size-1000
+      min: 72
+      max: 110
+      id: default-9
+    - handle: size-1100
+      min: 84
+      max: 135
+      id: default-10
+    - handle: size-1200
+      min: 90
+      max: 150
+      id: default-11
+  sizes_css:
+    - handle: size-100
+      value: 'clamp(0.9375rem, 0.9148rem + 0.1136vw, 1rem)'
+    - handle: size-200
+      value: 'clamp(1rem, 0.9545rem + 0.2273vw, 1.125rem)'
+    - handle: size-300
+      value: 'clamp(1.125rem, 1.0341rem + 0.4545vw, 1.375rem)'
+    - handle: size-400
+      value: 'clamp(1.3125rem, 1.1989rem + 0.5682vw, 1.625rem)'
+    - handle: size-500
+      value: 'clamp(1.5rem, 1.2727rem + 1.1364vw, 2.125rem)'
+    - handle: size-600
+      value: 'clamp(1.9375rem, 1.642rem + 1.4773vw, 2.75rem)'
+    - handle: size-700
+      value: 'clamp(2.375rem, 1.9659rem + 2.0455vw, 3.5rem)'
+    - handle: size-800
+      value: 'clamp(3rem, 2.5rem + 2.5vw, 4.375rem)'
+    - handle: size-900
+      value: 'clamp(3.75rem, 3.1591rem + 2.9545vw, 5.375rem)'
+    - handle: size-1000
+      value: 'clamp(4.5rem, 3.6364rem + 4.3182vw, 6.875rem)'
+    - handle: size-1100
+      value: 'clamp(5.25rem, 4.0909rem + 5.7955vw, 8.4375rem)'
+    - handle: size-1200
+      value: 'clamp(5.625rem, 4.2614rem + 6.8182vw, 9.375rem)'
+font_family:
+  base: Inter
+  base_font_weight: '400'
+  base_wdth: '100'
+  headings: BarlowCondensed
+  headline_font_weight: '400'
+  heading_wdth: '100'
+  headings_uppercase: false
+line_height: leading-normal
+font_scale_preview:
+  h1: size-800
+  h2: size-700
+  h3: size-600
+  h4: size-500
+  h5: size-400
+  h6: size-300
+  p: size-100
+button_font: '--font-base'
+button_size: '--size-200'
+button_weight: '--font-weight-font-semibold'
+button_width: '100'
+button_radius: '--radius-none'
+button_uppercase: false
+button_preview:
+  bg: '#4f46e5'
+  text: '#ffffff'
+opacity: 50%
+show_blog: true
+show_employees: true
+show_services: false
+show_cases: false
+show_events: false
+show_products: false
+show_testimonials: false
+show_reusable_sections: false
